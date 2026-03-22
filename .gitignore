@@ -1,0 +1,27 @@
+# Node/React
+node_modules/
+client/node_modules/
+build/
+dist/
+coverage/
+*.log
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Environment files
+.env
+.env.*
+
+# OS/editor
+.DS_Store
+.vscode/
+.idea/
+
+# Project-specific secrets/data
+server/config.py
+server/emails.json
+server/workspace_service_account.json
